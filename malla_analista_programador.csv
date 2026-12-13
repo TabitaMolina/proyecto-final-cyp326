@@ -1,0 +1,24 @@
+semestre,codigo,asignatura,area,estado,nota
+1° Semestre,FGFC03,Formación Ciudadana,Formación General,Aprobada,6.6
+1° Semestre,MTAE02,Resolución de Problemas en Álgebra,Matemáticas,Aprobada,5.4
+1° Semestre,TI3011,Introducción a la Programación Segura,Programación,Aprobada,5.9
+1° Semestre,TI3012,Fundamentos de Base de Datos,Datos,Aprobada,6.3
+1° Semestre,TI3013,Fundamentos de Hardware y Software,Infraestructura,Aprobada,6.0
+2° Semestre,ATAN01,Administración,Gestión,Aprobada,5.7
+2° Semestre,MTFM01,Funciones y Matrices,Matemáticas,Aprobada,6.1
+2° Semestre,TI3021,Programación Orientada a Objeto Seguro,Programación,Aprobada,6.6
+2° Semestre,TI3022,Bases de Datos Estructuradas,Datos,Aprobada,5.5
+2° Semestre,TI3023,Metodología de Desarrollo Ágil,Gestión,Aprobada,5.9
+2° Semestre,TI3025,Modelamiento de Soluciones Informáticas,Programación,Aprobada,6.9
+3° Semestre,FGIE01,Innovación y Emprendimiento I,Formación General,Aprobada,6.7
+3° Semestre,TI3031,Programación Front End,Programación,Aprobada,6.5
+3° Semestre,TI3032,Bases de Datos No Estructuradas,Datos,Aprobada,5.2
+3° Semestre,TI3034,Fundamentos de Seguridad de la Información,Infraestructura,Aprobada,6.3
+3° Semestre,TI3035,Sistemas Operativos,Infraestructura,Aprobada,5.4
+3° Semestre,TILE01,Electivo de Tendencias I,Electivo,Aprobada,5.5
+4° Semestre,FGES01,Inglés Inicial,Formación General,Por cursar,
+4° Semestre,TI3041,Programación Back End,Programación,Por cursar,
+4° Semestre,TI3042,Aplicaciones Móviles para IoT,Programación,Aprobada,7.0
+4° Semestre,TI3043,Ingeniería de Software,Gestión,Por cursar,
+4° Semestre,TIHI43,Proyecto Integrado,Proyecto,Por cursar,
+4° Semestre,TILE02,Electivo de Tendencias II,Electivo,Por cursar,
